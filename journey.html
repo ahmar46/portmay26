@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Journey - ElectrifyingCodes</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Outfit:wght@300;400;500;600&family=JetBrains+Mono:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="nav" id="nav">
+    <div class="nav-inner container">
+      <a href="index.html#hero" class="nav-logo">
+        <span class="logo-bracket">&lt;</span><span class="logo-text">EC</span><span class="logo-bracket">/&gt;</span>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="story.html" class="nav-link">My Story</a></li>
+        <li><a href="index.html#skills" class="nav-link">Skills</a></li>
+        <li><a href="index.html#workflow" class="nav-link">How I Work</a></li>
+        <li><a href="index.html#projects" class="nav-link">Projects</a></li>
+        <li><a href="index.html#creator" class="nav-link">Creator</a></li>
+        <li><a href="journey.html" class="nav-link active">Journey</a></li>
+        <li><a href="index.html#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-right">
+        <a href="index.html#contact" class="nav-hire">Hire Me</a>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="nav-mobile" id="navMobile">
+      <ul>
+        <li><a href="story.html" class="nav-link">My Story</a></li>
+        <li><a href="index.html#skills" class="nav-link">Skills</a></li>
+        <li><a href="index.html#workflow" class="nav-link">How I Work</a></li>
+        <li><a href="index.html#projects" class="nav-link">Projects</a></li>
+        <li><a href="index.html#creator" class="nav-link">Creator</a></li>
+        <li><a href="journey.html" class="nav-link active">Journey</a></li>
+        <li><a href="index.html#contact" class="nav-link">Contact</a></li>
+        <li><a href="index.html#contact" class="nav-hire">Hire Me</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main>
+    <section class="journey journey-page" id="journey">
+      <div class="container">
+        <div class="sec-label reveal-item">
+          <span class="sec-label-line"></span>
+          <span>001 - Journey</span>
+        </div>
+
+        <h1 class="sec-title reveal-item">
+          The story <em class="accent">so far.</em>
+        </h1>
+
+        <div class="timeline" id="timeline">
+          <div class="tl-track"><div class="tl-fill" id="tlFill"></div></div>
+
+          <div class="tl-item tl-item--left reveal-item">
+            <div class="tl-dot"><div class="tl-dot-ring"></div></div>
+            <div class="tl-card">
+              <span class="tl-year">2022</span>
+              <h3 class="tl-title">First Line of Code</h3>
+              <p class="tl-text">Opened VS Code for the first time. Wrote <code>&lt;h1&gt;Hello World&lt;/h1&gt;</code> and felt the electricity. The spark was lit.</p>
+            </div>
+          </div>
+
+          <div class="tl-item tl-item--right reveal-item">
+            <div class="tl-dot"><div class="tl-dot-ring"></div></div>
+            <div class="tl-card">
+              <span class="tl-year">2023</span>
+              <h3 class="tl-title">JavaScript Clicked</h3>
+              <p class="tl-text">After weeks of confusion, JS finally made sense. Started building real interactive projects and felt the magic of the DOM.</p>
+            </div>
+          </div>
+
+          <div class="tl-item tl-item--left reveal-item">
+            <div class="tl-dot"><div class="tl-dot-ring"></div></div>
+            <div class="tl-card">
+              <span class="tl-year">2023</span>
+              <h3 class="tl-title">Started Creating Content</h3>
+              <p class="tl-text">Launched ElectrifyingCodes. Started sharing what I was learning. The audience grew because I showed up consistently.</p>
+            </div>
+          </div>
+
+          <div class="tl-item tl-item--right reveal-item">
+            <div class="tl-dot"><div class="tl-dot-ring"></div></div>
+            <div class="tl-card">
+              <span class="tl-year">2024</span>
+              <h3 class="tl-title">First Freelance Client</h3>
+              <p class="tl-text">Landed my first paid project, a complete website redesign. Turned skills into income. This changed everything.</p>
+            </div>
+          </div>
+
+          <div class="tl-item tl-item--left reveal-item">
+            <div class="tl-dot"><div class="tl-dot-ring"></div></div>
+            <div class="tl-card">
+              <span class="tl-year">2024</span>
+              <h3 class="tl-title">20K+ Audience Milestone</h3>
+              <p class="tl-text">Crossed 20,000 followers across platforms by delivering real value, not just content.</p>
+            </div>
+          </div>
+
+          <div class="tl-item tl-item--right tl-item--future reveal-item">
+            <div class="tl-dot tl-dot--future"><div class="tl-dot-ring"></div></div>
+            <div class="tl-card">
+              <span class="tl-year">2025+</span>
+              <h3 class="tl-title">Full Stack &amp; Beyond</h3>
+              <p class="tl-text">Learning backend, databases, and deployment. The mission: build complete products, not just interfaces. The next chapter is being written.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
